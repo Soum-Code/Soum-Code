@@ -36,7 +36,7 @@ I'm an M.Tech student in AI and Data Science at KIIT University (with LTIMindtre
 
 In each picture, the red part is the one that failed.
 
-**Also here:** [RLMs](https://github.com/Soum-Code/RLMs), on why LLMs that keep refining their own answers don't settle · [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), Atom of Thoughts fine-tuning on Qwen2.5 with PEFT and 4-bit quantization · [Multi-Modal-Convergence-Detection](https://github.com/Soum-Code/Multi-Modal-Convergence-Detection), text and image alignment checks
+**Also here:** [RLMs](https://github.com/Soum-Code/RLMs), on what happens when an LLM keeps refining its own answer · [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), Atom of Thoughts fine-tuning on Qwen2.5 with PEFT and 4-bit quantization · [Multi-Modal-Convergence-Detection](https://github.com/Soum-Code/Multi-Modal-Convergence-Detection), text and image alignment checks
 
 ## What I work with
 
