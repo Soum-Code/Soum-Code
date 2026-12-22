@@ -40,9 +40,7 @@ In each picture, the red part is the one that failed.
 
 ## What I work with
 
-| | |
-|---|---|
-| **LLM systems** | LangGraph, RAG, evaluation, hallucination detection |
-| **Models** | PyTorch, Transformers, PEFT, QLoRA, Sentence-Transformers, DeBERTa-NLI |
-| **Services** | Python, FastAPI, Docker, Azure, SQLite, React |
-| **At work** | C#, .NET |
+- **LLM systems:** LangGraph, RAG, evaluation, hallucination detection
+- **Models:** PyTorch, Transformers, PEFT, QLoRA, Sentence-Transformers, DeBERTa-NLI
+- **Services:** Python, FastAPI, Docker, Azure, SQLite, React
+- **At work:** C#, .NET
