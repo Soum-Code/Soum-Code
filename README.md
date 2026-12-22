@@ -36,7 +36,12 @@ I'm an M.Tech student in AI and Data Science at KIIT University (with LTIMindtre
 
 In each picture, the red part is the one that failed.
 
-**Also here:** [RLMs](https://github.com/Soum-Code/RLMs), on what happens when an LLM keeps refining its own answer · [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), a LoRA pipeline that trains small models on step-by-step reasoning · [Multi-Modal-Convergence-Detection](https://github.com/Soum-Code/Multi-Modal-Convergence-Detection), a prototype that checks if refining an answer and its image caption still helps
+**Also here:**
+
+- [Semantic search](https://github.com/Soum-Code/semantic-search-engine), which finds Amazon reviews by meaning across 50,000 of them, with FAISS and a re-ranker ([live demo](https://huggingface.co/spaces/Soum25/semantic-search-engine))
+- [RLMs](https://github.com/Soum-Code/RLMs), on what happens when an LLM keeps refining its own answer
+- [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), a LoRA pipeline that trains small models on step-by-step reasoning
+- [Multi-Modal-Convergence-Detection](https://github.com/Soum-Code/Multi-Modal-Convergence-Detection), a prototype that checks if refining an answer and its image caption still helps
 
 ## What I work with
 
