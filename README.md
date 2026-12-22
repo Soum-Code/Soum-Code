@@ -22,7 +22,7 @@ I'm an M.Tech student in AI and Data Science at KIIT University (with LTIMindtre
     <td width="33%" valign="top">
       <a href="https://github.com/Soum-Code/agenttrace"><img src="assets/card-agenttrace.jpg" width="100%" alt="AgentTrace"></a>
       <p>Finds the step where an LLM agent's run goes wrong. M.Tech research with a team of three; I lead the research and the architecture.</p>
-      <p>One simple tool-claim check beat the full system: <b>0.90 vs 0.68</b> step recall.</p>
+      <p>One simple tool-claim check beat the full system: <b>0.90 vs 0.68</b> step recall. Both still raise too many false alarms (precision 0.37 and 0.29).</p>
       <p><a href="https://github.com/Soum-Code/agenttrace">Code</a></p>
     </td>
     <td width="33%" valign="top">
@@ -36,7 +36,7 @@ I'm an M.Tech student in AI and Data Science at KIIT University (with LTIMindtre
 
 In each picture, the red part is the one that failed.
 
-**Also here:** [RLMs](https://github.com/Soum-Code/RLMs), on what happens when an LLM keeps refining its own answer · [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), Atom of Thoughts fine-tuning on Qwen2.5 with PEFT and 4-bit quantization · [Multi-Modal-Convergence-Detection](https://github.com/Soum-Code/Multi-Modal-Convergence-Detection), text and image alignment checks
+**Also here:** [RLMs](https://github.com/Soum-Code/RLMs), on what happens when an LLM keeps refining its own answer · [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), a LoRA pipeline that trains small models on step-by-step reasoning · [Multi-Modal-Convergence-Detection](https://github.com/Soum-Code/Multi-Modal-Convergence-Detection), a prototype that checks if refining an answer and its image caption still helps
 
 ## What I work with
 
