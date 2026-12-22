@@ -38,6 +38,7 @@ In each picture, the red part is the one that failed.
 
 **Also here:**
 
+- [Halfway](https://github.com/Soum-Code/halfway), which kills an MCP server in the middle of a tool call, retries, and checks the data. **16 of 68** tools tested on 30 servers lost data, got stuck, or broke their promise that a retry is safe
 - [Semantic search](https://github.com/Soum-Code/semantic-search-engine), which finds Amazon reviews by meaning across 50,000 of them, with FAISS and a re-ranker ([live demo](https://huggingface.co/spaces/Soum25/semantic-search-engine))
 - [RLMs](https://github.com/Soum-Code/RLMs), on what happens when an LLM keeps refining its own answer
 - [Fine_Tuning](https://github.com/Soum-Code/Fine_Tuning), a LoRA pipeline that trains small models on step-by-step reasoning
