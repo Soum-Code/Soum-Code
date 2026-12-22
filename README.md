@@ -22,7 +22,7 @@ I'm an M.Tech student in AI and Data Science at KIIT University (with LTIMindtre
     <td width="33%" valign="top">
       <a href="https://github.com/Soum-Code/agenttrace"><img src="assets/card-agenttrace.jpg" width="100%" alt="AgentTrace"></a>
       <p>Finds the step where an LLM agent's run goes wrong. M.Tech research with a team of three; I lead the research and the architecture.</p>
-      <p>One simple tool-claim check beat the full system: <b>0.90 vs 0.68</b> step recall. Both still raise too many false alarms (precision 0.37 and 0.29).</p>
+      <p>One simple tool-claim check beat all four first-layer checks combined: <b>0.90 vs 0.68</b> step recall. Both still raise too many false alarms (precision 0.37 and 0.29).</p>
       <p><a href="https://github.com/Soum-Code/agenttrace">Code</a></p>
     </td>
     <td width="33%" valign="top">
