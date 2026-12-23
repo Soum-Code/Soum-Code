@@ -28,7 +28,7 @@ I'm an M.Tech student in AI and Data Science at KIIT University (with LTIMindtre
     <td width="33%" valign="top">
       <a href="https://github.com/Soum-Code/CAR"><img src="assets/card-car.jpg" width="100%" alt="CAR"></a>
       <p>A study of what step-level verification misses, over 93,129 reasoning steps from 25,971 GSM8K solutions.</p>
-      <p><b>69.8%</b> of wrong steps have correct math but rest on a false earlier step.</p>
+      <p><b>78.5%</b> of wrong steps with a sum in them get the sum right. The mistake came earlier.</p>
       <p><a href="https://github.com/Soum-Code/CAR">Code and findings</a></p>
     </td>
   </tr>
